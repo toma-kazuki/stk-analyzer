@@ -1,0 +1,319 @@
+{
+  "scenario": {
+    "start_utc": "2026-08-25 17:00:00+00:00",
+    "end_utc": "2026-08-26 17:00:00+00:00",
+    "duration_hr": 24.0
+  },
+  "coverage_fom": {
+    "n_grid_points": 1116,
+    "latitude_min_deg": -67.083,
+    "latitude_max_deg": 67.083,
+    "revisit_min_min": 56.5532,
+    "revisit_max_min": 179.07646666666668,
+    "revisit_median_unweighted_min": 130.039675,
+    "revisit_area_weighted_mean_min": 131.22064329831167,
+    "revisit_area_weighted_p50_min": 143.04346666666666,
+    "revisit_area_weighted_p80_min": 159.0584333333333,
+    "revisit_area_weighted_p90_min": 159.0619047530548,
+    "revisit_area_weighted_p95_min": 159.06222670357377,
+    "area_fraction_revisit_le_10min": 0.0,
+    "area_fraction_revisit_le_20min": 0.0,
+    "area_fraction_revisit_le_30min": 0.0,
+    "area_fraction_revisit_le_60min": 0.01708159521825506
+  },
+  "complete_chain": {
+    "n_contact_intervals_raw": 59,
+    "n_contact_intervals_merged": 59,
+    "union_contact_min": 472.1458166666667,
+    "union_contact_hr": 7.869096944444444,
+    "availability_fraction": 0.32787903935185186,
+    "mean_interval_min": 8.002471468926553,
+    "median_interval_min": 7.318866666666667,
+    "max_interval_min": 13.6863,
+    "n_no_contact_gaps": 60,
+    "mean_gap_min": 16.130903055555553,
+    "median_gap_min": 4.978241666666667,
+    "max_gap_min": 167.82405,
+    "p90_gap_min": 12.491840000000002
+  },
+  "individual_satellites": [
+    {
+      "satellite": "Satellite111",
+      "plane": 1,
+      "slot": 1,
+      "n_passes": 4,
+      "total_contact_min": 23.31048333333333,
+      "mean_pass_min": 5.827620833333333,
+      "median_pass_min": 6.733633333333334,
+      "max_pass_min": 8.340266666666666
+    },
+    {
+      "satellite": "Satellite112",
+      "plane": 1,
+      "slot": 2,
+      "n_passes": 3,
+      "total_contact_min": 20.419533333333334,
+      "mean_pass_min": 6.806511111111111,
+      "median_pass_min": 7.991733333333333,
+      "max_pass_min": 8.482266666666666
+    },
+    {
+      "satellite": "Satellite113",
+      "plane": 1,
+      "slot": 3,
+      "n_passes": 2,
+      "total_contact_min": 16.6859,
+      "mean_pass_min": 8.34295,
+      "median_pass_min": 8.34295,
+      "max_pass_min": 8.401
+    },
+    {
+      "satellite": "Satellite114",
+      "plane": 1,
+      "slot": 4,
+      "n_passes": 4,
+      "total_contact_min": 20.86188333333333,
+      "mean_pass_min": 5.215470833333333,
+      "median_pass_min": 5.1304,
+      "max_pass_min": 8.468483333333333
+    },
+    {
+      "satellite": "Satellite115",
+      "plane": 1,
+      "slot": 5,
+      "n_passes": 4,
+      "total_contact_min": 24.780383333333337,
+      "mean_pass_min": 6.195095833333334,
+      "median_pass_min": 6.796841666666667,
+      "max_pass_min": 8.1894
+    },
+    {
+      "satellite": "Satellite116",
+      "plane": 1,
+      "slot": 6,
+      "n_passes": 5,
+      "total_contact_min": 26.096466666666668,
+      "mean_pass_min": 5.219293333333334,
+      "median_pass_min": 5.144733333333334,
+      "max_pass_min": 7.8250166666666665
+    },
+    {
+      "satellite": "Satellite121",
+      "plane": 2,
+      "slot": 1,
+      "n_passes": 5,
+      "total_contact_min": 25.655066666666666,
+      "mean_pass_min": 5.131013333333334,
+      "median_pass_min": 5.959983333333333,
+      "max_pass_min": 7.862466666666666
+    },
+    {
+      "satellite": "Satellite122",
+      "plane": 2,
+      "slot": 2,
+      "n_passes": 4,
+      "total_contact_min": 25.428566666666665,
+      "mean_pass_min": 6.357141666666666,
+      "median_pass_min": 6.797641666666666,
+      "max_pass_min": 8.16445
+    },
+    {
+      "satellite": "Satellite123",
+      "plane": 2,
+      "slot": 3,
+      "n_passes": 3,
+      "total_contact_min": 21.338250000000002,
+      "mean_pass_min": 7.112750000000001,
+      "median_pass_min": 7.695849999999999,
+      "max_pass_min": 8.46265
+    },
+    {
+      "satellite": "Satellite124",
+      "plane": 2,
+      "slot": 4,
+      "n_passes": 2,
+      "total_contact_min": 16.678066666666666,
+      "mean_pass_min": 8.339033333333333,
+      "median_pass_min": 8.339033333333333,
+      "max_pass_min": 8.4129
+    },
+    {
+      "satellite": "Satellite125",
+      "plane": 2,
+      "slot": 5,
+      "n_passes": 4,
+      "total_contact_min": 19.572633333333332,
+      "mean_pass_min": 4.893158333333333,
+      "median_pass_min": 4.856116666666667,
+      "max_pass_min": 8.480283333333334
+    },
+    {
+      "satellite": "Satellite126",
+      "plane": 2,
+      "slot": 6,
+      "n_passes": 4,
+      "total_contact_min": 22.716616666666667,
+      "mean_pass_min": 5.679154166666667,
+      "median_pass_min": 6.716966666666667,
+      "max_pass_min": 8.3564
+    },
+    {
+      "satellite": "Satellite131",
+      "plane": 3,
+      "slot": 1,
+      "n_passes": 3,
+      "total_contact_min": 22.028433333333336,
+      "mean_pass_min": 7.3428111111111125,
+      "median_pass_min": 6.910283333333334,
+      "max_pass_min": 8.453216666666666
+    },
+    {
+      "satellite": "Satellite132",
+      "plane": 3,
+      "slot": 2,
+      "n_passes": 4,
+      "total_contact_min": 24.430600000000002,
+      "mean_pass_min": 6.1076500000000005,
+      "median_pass_min": 6.564141666666667,
+      "max_pass_min": 8.128616666666666
+    },
+    {
+      "satellite": "Satellite133",
+      "plane": 3,
+      "slot": 3,
+      "n_passes": 4,
+      "total_contact_min": 24.11365,
+      "mean_pass_min": 6.0284125,
+      "median_pass_min": 6.7326999999999995,
+      "max_pass_min": 8.2979
+    },
+    {
+      "satellite": "Satellite134",
+      "plane": 3,
+      "slot": 4,
+      "n_passes": 3,
+      "total_contact_min": 21.865000000000002,
+      "mean_pass_min": 7.288333333333333,
+      "median_pass_min": 7.318866666666667,
+      "max_pass_min": 8.483316666666667
+    },
+    {
+      "satellite": "Satellite135",
+      "plane": 3,
+      "slot": 5,
+      "n_passes": 3,
+      "total_contact_min": 19.872633333333333,
+      "mean_pass_min": 6.62421111111111,
+      "median_pass_min": 8.062000000000001,
+      "max_pass_min": 8.327783333333333
+    },
+    {
+      "satellite": "Satellite136",
+      "plane": 3,
+      "slot": 6,
+      "n_passes": 4,
+      "total_contact_min": 20.49775,
+      "mean_pass_min": 5.1244375,
+      "median_pass_min": 5.0667,
+      "max_pass_min": 8.42765
+    },
+    {
+      "satellite": "Satellite141",
+      "plane": 4,
+      "slot": 1,
+      "n_passes": 4,
+      "total_contact_min": 18.903033333333333,
+      "mean_pass_min": 4.725758333333333,
+      "median_pass_min": 4.7411916666666665,
+      "max_pass_min": 8.310333333333334
+    },
+    {
+      "satellite": "Satellite142",
+      "plane": 4,
+      "slot": 2,
+      "n_passes": 3,
+      "total_contact_min": 21.821883333333336,
+      "mean_pass_min": 7.273961111111111,
+      "median_pass_min": 7.368533333333334,
+      "max_pass_min": 8.48345
+    },
+    {
+      "satellite": "Satellite143",
+      "plane": 4,
+      "slot": 3,
+      "n_passes": 4,
+      "total_contact_min": 23.8492,
+      "mean_pass_min": 5.9623,
+      "median_pass_min": 6.74725,
+      "max_pass_min": 8.316466666666667
+    },
+    {
+      "satellite": "Satellite144",
+      "plane": 4,
+      "slot": 4,
+      "n_passes": 5,
+      "total_contact_min": 24.661216666666668,
+      "mean_pass_min": 4.932243333333333,
+      "median_pass_min": 4.057533333333334,
+      "max_pass_min": 8.101066666666666
+    },
+    {
+      "satellite": "Satellite145",
+      "plane": 4,
+      "slot": 5,
+      "n_passes": 3,
+      "total_contact_min": 22.03075,
+      "mean_pass_min": 7.343583333333333,
+      "median_pass_min": 6.848583333333334,
+      "max_pass_min": 8.445233333333332
+    },
+    {
+      "satellite": "Satellite146",
+      "plane": 4,
+      "slot": 6,
+      "n_passes": 3,
+      "total_contact_min": 21.10095,
+      "mean_pass_min": 7.03365,
+      "median_pass_min": 7.787466666666666,
+      "max_pass_min": 8.43725
+    }
+  ],
+  "constellation_balance": {
+    "mean_total_contact_min": 22.02995625,
+    "std_total_contact_min": 2.6096139180953974,
+    "coefficient_of_variation": 0.11845751705001217,
+    "max_satellite": "Satellite116",
+    "max_total_contact_min": 26.096466666666668,
+    "min_satellite": "Satellite124",
+    "min_total_contact_min": 16.678066666666666,
+    "total_contact_min_by_plane": {
+      "1": 132.15465,
+      "2": 131.3892,
+      "3": 132.80806666666666,
+      "4": 132.36703333333332
+    },
+    "pass_count_by_plane": {
+      "1": 22,
+      "2": 22,
+      "3": 21,
+      "4": 22
+    },
+    "sum_individual_contact_min": 528.7189500000001,
+    "union_constellation_contact_min": 472.1458166666667,
+    "simultaneous_overlap_min": 56.57313333333344
+  },
+  "validation": {
+    "ok": true,
+    "messages": [],
+    "union_comparison": {
+      "n_a": 59,
+      "n_b": 59,
+      "duration_a_sec": 28328.749,
+      "duration_b_sec": 28328.749,
+      "duration_delta_sec": 0.0,
+      "count_match": true,
+      "max_boundary_delta_sec": 0.0,
+      "consistent": true
+    }
+  }
+}
